@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "growi": {
+      "url": "https://api.growi.io/mcp"
+    }
+  }
+}
