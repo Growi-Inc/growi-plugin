@@ -20,6 +20,13 @@ This plugin connects your assistant to your Growi organization through Growi's h
 - Your connected Shopify store and TikTok Shop numbers.
 - Changes you approve (owners and admins). The assistant shows what will change and asks first.
 
+## Install
+
+- Cursor: add `https://api.growi.io/mcp` as a remote MCP server.
+- Gemini CLI: `gemini extensions install https://github.com/Growi-Inc/growi-plugin`
+- Antigravity: `agy plugin install https://github.com/Growi-Inc/growi-plugin/tree/main/antigravity`
+- Any other assistant: add the same address as a remote MCP server.
+
 ## Setup
 
 1. Install the plugin.

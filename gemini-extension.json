@@ -1,0 +1,13 @@
+{
+  "name": "growi",
+  "version": "1.0.0",
+  "description": "Ask about your creator campaigns, sales, posts and payouts in Growi, and make changes you approve.",
+  "mcpServers": {
+    "growi": {
+      "httpUrl": "https://api.growi.io/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
