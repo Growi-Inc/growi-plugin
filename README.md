@@ -44,6 +44,6 @@ What the assistant can do follows your role in Growi. A viewer can only read. It
 ## Help
 
 - Docs: https://docs.growi.io/ai/mcp-tools
-- Email: support@growi.io
+- Email: hello@growi.io
 - Privacy: https://www.growi.io/legal/privacy
 - Terms: https://www.growi.io/legal/terms
